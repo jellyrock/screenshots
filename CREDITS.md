@@ -1,0 +1,94 @@
+These files appear in JellyRock's screenshots, which show them unmodified, scaled to fit the screen.
+
+## Movies
+
+- Big Buck Bunny (2008) by Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File%3ABig_Buck_Bunny_4K.webm)
+- Sintel (2010) by Durian Open Movie project, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File%3ASintel_movie_4K.webm)
+- Tears of Steel (2012) by Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File%3ATears_of_Steel_1080p.webm)
+- Elephants Dream (2006) by Orange Open Movie Project Studio, [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/), [source](https://archive.org/details/ElephantsDream)
+- Cosmos Laundromat (2015) by Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/CosmosLaundromatFirstCycle)
+- Spring (2019) by Andy Goralczyk / Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File%3ASpring_-_Blender_Open_Movie.webm)
+- Sprite Fright (2021) by Blender Studio, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File%3ASprite_Fright_-_Blender_Open_Movie-full_movie.webm)
+- Coffee Run (2020) by Blender Institution, [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/), [source](https://archive.org/details/coffee-run)
+- Charge (2022) by Blender Institution, [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/), [source](https://archive.org/details/charge_202601)
+- Nosferatu (1922) by F. W. Murnau / Henrik Galeen, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File%3ANosferatu_%281922%29.webm)
+- The Cabinet of Dr. Caligari (1920) by Robert Wiene / Carl Mayer / Hans Janowitz, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File%3AThe_Cabinet_of_Dr._Caligari_%281920%29.webm)
+- Night of the Living Dead (1968) by George A. Romero, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File%3ANight_of_the_Living_Dead_%281968%29.webm)
+- The General (1926), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.copyright.gov/circs/circ15a.pdf)
+- Sherlock Jr. (1924), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.copyright.gov/circs/circ15a.pdf)
+- Safety Last! (1923), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.copyright.gov/circs/circ15a.pdf)
+- The Lost World (1925), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.copyright.gov/circs/circ15a.pdf)
+
+## Posters
+
+- Big Buck Bunny (2008) by Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:Big_buck_bunny_poster_big.jpg)
+- Sintel (2010) by Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:Sintel_poster.jpg)
+- Tears of Steel (2012) by Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:Tos-poster.png)
+- Elephants Dream (2006) by Bassam Kurdali, Andy Goralczyk, and the Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:ElephantsDreamPoster.jpg)
+- Cosmos Laundromat (2015) by Andy Goralczyk and the Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:CosmosLaundromatPoster.jpg)
+- Spring (2019) by Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:Spring2019AlphaPosterBlender.jpg)
+- Sprite Fright (2021) by Blender Studio, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:Sprite_Fright-movie_poster.jpg)
+- Coffee Run (2020) by Hjalti Hjalmarsson (Blender Cloud), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:Coffee_Run-movie_poster.png)
+- Charge (2022) by Blender Studio, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:Charge-movie_poster.jpg)
+- Nosferatu (1922) by F. W. Murnau, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_%281922%29.jpg)
+- The Cabinet of Dr. Caligari (1920) by Lionel S. Reiss, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Doctor_Caligari_Movie_poster.jpg)
+- Night of the Living Dead (1968), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Night_Of_The_Living_Dead_%281968%29_-_Poster.jpg)
+- The General (1926) by United Artists Corporation, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:The_General_%281926%29_-_Movie_Poster_2.png)
+- Sherlock Jr. (1924), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Sherlock_jr_poster.jpg)
+- Safety Last! (1923), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Safety_last_poster.jpg)
+- The Lost World (1925) by First National Pictures, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:The_Lost_World_%281925%29_-_film_poster.jpg)
+
+## Episodes
+
+- Chinese Reds Enter the Korean War by National Archives and Records Administration, [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/), [source](https://archive.org/details/gov.archives.arc.2569442)
+- The United Nations Offensive Continues by National Archives and Records Administration, [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/), [source](https://archive.org/details/gov.archives.arc.2569446)
+- The Reds Launch Their Expected Spring Offensive by National Archives and Records Administration, [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/), [source](https://archive.org/details/gov.archives.arc.2569448)
+- Korean Wind-Up by National Archives and Records Administration, [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/), [source](https://archive.org/details/gov.archives.arc.2569505)
+- Space to Ground 226 (2018), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Space to Ground 227 (2018), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Space to Ground 228 (2018), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+## People
+
+- Max Schreck (1922), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Max_Schreck_1922.jpg)
+
+## Music
+
+- Komiku - It's time for adventure vol 5 - 01 Ancient Heavy Tech Donjon by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5)
+- Komiku - It's time for adventure vol 5 - 02 Tenacious, incompetent, honorous, scientist, bouffon (evil side kick theme) by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5)
+- Komiku - It's time for adventure vol 5 - 03 You have 200 seconds to escape by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5)
+- Komiku - It's time for adventure vol 5 - 04 I need a heroïc figure (main character theme) by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5)
+- Komiku - It's time for adventure vol 5 - 05 Xenobiological Forest by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5)
+- 01 - Gurdonark - Face by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
+- 02 - LR - Blooming Flower by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
+- 03 - Gurdonark - Cave by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
+- 04 - LR - Anthropomystery by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
+- Seeker by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
+- Run by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
+- Harbor by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
+- Imminence by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
+- Monkeys Spinning Monkeys by Kevin MacLeod, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://incompetech.com/music/royalty-free/faq.html)
+
+## Album covers
+
+- It's time for adventure vol 5 (2017) by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://archive.org/details/Komiku-Its_Time_For_Adventure_Vol5)
+- Harmony (2020) by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
+- The Run by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
+
+## Photos
+
+- Apollo 11 Mission image -  Lunar surface and Lunar Module (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Astronaut Edwin Aldrin deploying Solar Wind Composition experiment (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Astronaut Edwin Aldrin prepares to deploy EASEP on surface of moon (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Close-up view of astronauts footprint in lunar soil (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Apollo 11 Mission image - Astronaut bootprint on the lunar surface (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Astronaut Edwin Aldrin egresses lunar module on lunar surface (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Close-up view of astronauts foot and footprint in lunar soil (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Apollo 11 Mission image - Astronaut Edwin Aldrin poses beside th (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Astronaut Edwin Aldrin poses for photograph beside deployed U.S. flag (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Apollo 11 Mission image - Astronaut Edwin Aldrin descends the Lu (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Astronaut Edwin Aldrin descends steps of Lunar Module ladder to walk on moon (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- View Apollo 11 Lunar Module as it rested on lunar surface (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- View of plaque Apollo 11 astronauts left on moon (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
