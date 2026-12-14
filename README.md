@@ -10,6 +10,8 @@ These images are made in [jellyrock/jellyrock](https://github.com/jellyrock/jell
 
 Every screen in the app, captured on a real Roku. The full gallery below is in **English (US)**. The other languages are the **Roku Channel Store** listing assets, so those folders hold only the 6 store screenshots, not the full gallery.
 
+The `store/` folder holds the Roku's original frame for each store screenshot, per language. `npm run screenshots:store` bundles them, unchanged, for upload to the store listing.
+
 Captured against Jellyfin 12.4.0.
 
 The films, music and photos in these images are openly licensed or public domain: see [CREDITS.md](CREDITS.md).
