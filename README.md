@@ -129,16 +129,17 @@ The films, music and photos in these images are openly licensed or public domain
     <td align="center" valign="top"><a href="en_US/subtitleLanguages.webp"><img src="en_US/subtitleLanguages.webp" width="260" alt="Subtitle search languages"></a><br>Subtitle search languages</td>
   </tr>
   <tr>
+    <td align="center" valign="top"><a href="en_US/movieDeleteQuestion.webp"><img src="en_US/movieDeleteQuestion.webp" width="260" alt="Delete confirmation"></a><br>Delete confirmation</td>
     <td align="center" valign="top"><a href="en_US/seriesDetails.webp"><img src="en_US/seriesDetails.webp" width="260" alt="Series details"></a><br>Series details</td>
     <td align="center" valign="top"><a href="en_US/seasonDetails.webp"><img src="en_US/seasonDetails.webp" width="260" alt="Season details"></a><br>Season details</td>
-    <td align="center" valign="top"><a href="en_US/episodeDetails.webp"><img src="en_US/episodeDetails.webp" width="260" alt="Episode details"></a><br>Episode details</td>
   </tr>
   <tr>
+    <td align="center" valign="top"><a href="en_US/episodeDetails.webp"><img src="en_US/episodeDetails.webp" width="260" alt="Episode details"></a><br>Episode details</td>
     <td align="center" valign="top"><a href="en_US/musicAlbumDetails.webp"><img src="en_US/musicAlbumDetails.webp" width="260" alt="Album details"></a><br>Album details</td>
     <td align="center" valign="top"><a href="en_US/musicArtistDetails.webp"><img src="en_US/musicArtistDetails.webp" width="260" alt="Artist details"></a><br>Artist details</td>
-    <td align="center" valign="top"><a href="en_US/audioDetails.webp"><img src="en_US/audioDetails.webp" width="260" alt="Song details"></a><br>Song details</td>
   </tr>
   <tr>
+    <td align="center" valign="top"><a href="en_US/audioDetails.webp"><img src="en_US/audioDetails.webp" width="260" alt="Song details"></a><br>Song details</td>
     <td align="center" valign="top"><a href="en_US/playlistDetails.webp"><img src="en_US/playlistDetails.webp" width="260" alt="Playlist details"></a><br>Playlist details</td>
     <td align="center" valign="top"><a href="en_US/personDetails.webp"><img src="en_US/personDetails.webp" width="260" alt="Cast member details"></a><br>Cast member details</td>
   </tr>
@@ -153,8 +154,8 @@ These screens need content the public demo server doesn't have.
 - **Collections library** (Collections): needs a collections library
 - **Music videos tab** (Music videos): needs a music videos library
 - **Music video folders** (Music videos): needs a music videos library
-- **Photos library** (Photos): needs a photo library
-- **Home videos library** (Home videos): needs a home videos library
+- **Photos library** (Photos): needs a home videos and photos library with photos in it
+- **Home videos library** (Home videos): needs a home videos and photos library with folders of videos
 - **TV channels** (Live TV): needs a Live TV tuner or M3U source
 - **TV guide** (Live TV): needs a Live TV tuner or M3U source
 
