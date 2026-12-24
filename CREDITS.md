@@ -1,4 +1,4 @@
-These files appear in JellyRock's screenshots, which show them unmodified, scaled to fit the screen.
+These files appear in JellyRock's screenshots, scaled to fit the screen. Some films and episodes are shown with subtitle or audio tracks added, split in two, at a smaller size, or as short excerpts.
 
 ## Movies
 
@@ -47,6 +47,10 @@ These files appear in JellyRock's screenshots, which show them unmodified, scale
 - Space to Ground 226 (2018), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - Space to Ground 227 (2018), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - Space to Ground 228 (2018), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- NASA ScienceCasts: Station Science 101: Earth Observation from the Space Station (2024), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- NASA Explorers: Orbiting Laboratory (2020), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Mars Report: Earth to Mars: How NASA Keeps Curiosity Connected (2024), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Webb Journey to Space: Webb Journey to Space EP1 (2021), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 
 ## People
 
@@ -68,12 +72,21 @@ These files appear in JellyRock's screenshots, which show them unmodified, scale
 - Harbor by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
 - Imminence by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
 - Monkeys Spinning Monkeys by Kevin MacLeod, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://incompetech.com/music/royalty-free/faq.html)
+- Take Me Out to the Ball Game (1908) by Harvey Hindermyer, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.loc.gov/item/jukebox-730655/)
+
+## Music videos
+
+- A Year Ago (2021) by NEFFEX, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:NEFFEX_-_A_YEAR_AGO_(Copyright_Free).webm)
+- Chance (2018) by NEFFEX, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:NEFFEX_-_Chance_(Copyright_Free).webm)
+- Cold (2018) by NEFFEX, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:NEFFEX_-_Cold_%EF%B8%8F(Copyright_Free).webm)
+- Grateful (2016) by NEFFEX, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:NEFFEX_-_Grateful_(Copyright_Free).webm)
 
 ## Album covers
 
 - It's time for adventure vol 5 (2017) by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://archive.org/details/Komiku-Its_Time_For_Adventure_Vol5)
 - Harmony (2020) by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
 - The Run by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
+- Take Me Out to the Ball Game (1908), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.loc.gov/item/jukebox-730655/)
 
 ## Photos
 
@@ -92,3 +105,4 @@ These files appear in JellyRock's screenshots, which show them unmodified, scale
 - Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - View Apollo 11 Lunar Module as it rested on lunar surface (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - View of plaque Apollo 11 astronauts left on moon (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Earth Observations taken by Expedition 44 crewmember (2015), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)

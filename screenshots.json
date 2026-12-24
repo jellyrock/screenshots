@@ -33,6 +33,7 @@
     "searchRecent",
     "subtitlePanel",
     "subtitleLanguages",
+    "movieDeleteQuestion",
     "moviesLibraryGrid",
     "moviesLibraryDense",
     "moviesLibraryLarge",
@@ -289,6 +290,10 @@
         {
           "name": "subtitleLanguages",
           "caption": "Subtitle search languages"
+        },
+        {
+          "name": "movieDeleteQuestion",
+          "caption": "Delete confirmation"
         },
         {
           "name": "seriesDetails",
