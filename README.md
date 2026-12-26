@@ -86,6 +86,7 @@ The films, music and photos in these images are openly licensed or public domain
   </tr>
   <tr>
     <td align="center" valign="top"><a href="en_US/tvLibraryFavorites.webp"><img src="en_US/tvLibraryFavorites.webp" width="260" alt="Favorite shows"></a><br>Favorite shows</td>
+    <td align="center" valign="top"><a href="en_US/tvLibraryCollections.webp"><img src="en_US/tvLibraryCollections.webp" width="260" alt="TV collections"></a><br>TV collections</td>
   </tr>
 </table>
 
@@ -120,6 +121,31 @@ The films, music and photos in these images are openly licensed or public domain
   </tr>
 </table>
 
+## Music videos
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/musicVideosLibrary.webp"><img src="en_US/musicVideosLibrary.webp" width="260" alt="Music videos tab"></a><br>Music videos tab</td>
+    <td align="center" valign="top"><a href="en_US/musicVideosFolders.webp"><img src="en_US/musicVideosFolders.webp" width="260" alt="Music video folders"></a><br>Music video folders</td>
+  </tr>
+</table>
+
+## Photos
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/photosLibrary.webp"><img src="en_US/photosLibrary.webp" width="260" alt="Photos library"></a><br>Photos library</td>
+  </tr>
+</table>
+
+## Home videos
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeVideosLibrary.webp"><img src="en_US/homeVideosLibrary.webp" width="260" alt="A folder of home videos"></a><br>A folder of home videos</td>
+  </tr>
+</table>
+
 ## Item details
 
 <table>
@@ -144,20 +170,6 @@ The films, music and photos in these images are openly licensed or public domain
     <td align="center" valign="top"><a href="en_US/personDetails.webp"><img src="en_US/personDetails.webp" width="260" alt="Cast member details"></a><br>Cast member details</td>
   </tr>
 </table>
-
-## Not captured yet
-
-These screens need content the public demo server doesn't have.
-
-- **Movie collections** (Movies): needs a movie collection (the demo user cannot create one)
-- **TV collections** (Shows): needs a collection of shows
-- **Collections library** (Collections): needs a collections library
-- **Music videos tab** (Music videos): needs a music videos library
-- **Music video folders** (Music videos): needs a music videos library
-- **Photos library** (Photos): needs a home videos and photos library with photos in it
-- **Home videos library** (Home videos): needs a home videos and photos library with folders of videos
-- **TV channels** (Live TV): needs a Live TV tuner or M3U source
-- **TV guide** (Live TV): needs a Live TV tuner or M3U source
 
 ## Using these screenshots
 

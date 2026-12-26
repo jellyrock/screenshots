@@ -50,6 +50,7 @@
     "tvLibrarySortMenu",
     "tvLibraryFilterMenu",
     "tvLibraryFavorites",
+    "tvLibraryCollections",
     "musicLibraryAlbumArtists",
     "musicLibraryAlbums",
     "musicLibraryArtists",
@@ -61,6 +62,10 @@
     "playlistsLibraryGearMenu",
     "playlistsLibrarySortMenu",
     "playlistsLibraryFilterMenu",
+    "musicVideosLibrary",
+    "musicVideosFolders",
+    "photosLibrary",
+    "homeVideosLibrary",
     "seriesDetails",
     "seasonDetails",
     "episodeDetails",
@@ -216,6 +221,10 @@
         {
           "name": "tvLibraryFavorites",
           "caption": "Favorite shows"
+        },
+        {
+          "name": "tvLibraryCollections",
+          "caption": "TV collections"
         }
       ]
     },
@@ -272,6 +281,40 @@
         {
           "name": "playlistsLibraryFilterMenu",
           "caption": "Playlists filter menu"
+        }
+      ]
+    },
+    {
+      "id": "music-videos",
+      "title": "Music videos",
+      "screens": [
+        {
+          "name": "musicVideosLibrary",
+          "caption": "Music videos tab"
+        },
+        {
+          "name": "musicVideosFolders",
+          "caption": "Music video folders"
+        }
+      ]
+    },
+    {
+      "id": "photos",
+      "title": "Photos",
+      "screens": [
+        {
+          "name": "photosLibrary",
+          "caption": "Photos library"
+        }
+      ]
+    },
+    {
+      "id": "home-videos",
+      "title": "Home videos",
+      "screens": [
+        {
+          "name": "homeVideosLibrary",
+          "caption": "A folder of home videos"
         }
       ]
     },
