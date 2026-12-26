@@ -68,6 +68,7 @@ The films, music and photos in these images are openly licensed or public domain
   </tr>
   <tr>
     <td align="center" valign="top"><a href="en_US/moviesLibraryFavorites.webp"><img src="en_US/moviesLibraryFavorites.webp" width="260" alt="Favorite movies"></a><br>Favorite movies</td>
+    <td align="center" valign="top"><a href="en_US/moviesLibraryCollections.webp"><img src="en_US/moviesLibraryCollections.webp" width="260" alt="Movie collections"></a><br>Movie collections</td>
   </tr>
 </table>
 
@@ -121,6 +122,14 @@ The films, music and photos in these images are openly licensed or public domain
   </tr>
 </table>
 
+## Collections
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/collectionsLibrary.webp"><img src="en_US/collectionsLibrary.webp" width="260" alt="Collections library"></a><br>Collections library</td>
+  </tr>
+</table>
+
 ## Music videos
 
 <table>
@@ -143,6 +152,15 @@ The films, music and photos in these images are openly licensed or public domain
 <table>
   <tr>
     <td align="center" valign="top"><a href="en_US/homeVideosLibrary.webp"><img src="en_US/homeVideosLibrary.webp" width="260" alt="A folder of home videos"></a><br>A folder of home videos</td>
+  </tr>
+</table>
+
+## Live TV
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/liveTvChannels.webp"><img src="en_US/liveTvChannels.webp" width="260" alt="TV channels"></a><br>TV channels</td>
+    <td align="center" valign="top"><a href="en_US/liveTvGuide.webp"><img src="en_US/liveTvGuide.webp" width="260" alt="TV guide"></a><br>TV guide</td>
   </tr>
 </table>
 
