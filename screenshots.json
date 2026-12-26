@@ -43,6 +43,7 @@
     "moviesLibrarySortMenu",
     "moviesLibraryFilterMenu",
     "moviesLibraryFavorites",
+    "moviesLibraryCollections",
     "tvLibraryShows",
     "tvLibraryNetworks",
     "tvLibraryGenres",
@@ -62,10 +63,13 @@
     "playlistsLibraryGearMenu",
     "playlistsLibrarySortMenu",
     "playlistsLibraryFilterMenu",
+    "collectionsLibrary",
     "musicVideosLibrary",
     "musicVideosFolders",
     "photosLibrary",
     "homeVideosLibrary",
+    "liveTvChannels",
+    "liveTvGuide",
     "seriesDetails",
     "seasonDetails",
     "episodeDetails",
@@ -187,6 +191,10 @@
         {
           "name": "moviesLibraryFavorites",
           "caption": "Favorite movies"
+        },
+        {
+          "name": "moviesLibraryCollections",
+          "caption": "Movie collections"
         }
       ]
     },
@@ -285,6 +293,16 @@
       ]
     },
     {
+      "id": "collections",
+      "title": "Collections",
+      "screens": [
+        {
+          "name": "collectionsLibrary",
+          "caption": "Collections library"
+        }
+      ]
+    },
+    {
       "id": "music-videos",
       "title": "Music videos",
       "screens": [
@@ -315,6 +333,20 @@
         {
           "name": "homeVideosLibrary",
           "caption": "A folder of home videos"
+        }
+      ]
+    },
+    {
+      "id": "live-tv",
+      "title": "Live TV",
+      "screens": [
+        {
+          "name": "liveTvChannels",
+          "caption": "TV channels"
+        },
+        {
+          "name": "liveTvGuide",
+          "caption": "TV guide"
         }
       ]
     },
