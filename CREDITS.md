@@ -63,10 +63,12 @@ These files appear in JellyRock's screenshots, scaled to fit the screen. Some fi
 - Komiku - It's time for adventure vol 5 - 03 You have 200 seconds to escape by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5)
 - Komiku - It's time for adventure vol 5 - 04 I need a heroïc figure (main character theme) by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5)
 - Komiku - It's time for adventure vol 5 - 05 Xenobiological Forest by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5)
+- Komiku - It's time for adventure vol 4 - 01 Opening (2017) by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_4)
 - 01 - Gurdonark - Face by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
 - 02 - LR - Blooming Flower by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
 - 03 - Gurdonark - Cave by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
 - 04 - LR - Anthropomystery by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
+- Belleville Saga (2008) by Gurdonark and mystified, [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/), [source](https://archive.org/details/ParticularStreamsRemixes)
 - Seeker by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
 - Run by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
 - Harbor by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
@@ -84,7 +86,9 @@ These files appear in JellyRock's screenshots, scaled to fit the screen. Some fi
 ## Album covers
 
 - It's time for adventure vol 5 (2017) by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://archive.org/details/Komiku-Its_Time_For_Adventure_Vol5)
+- It's time for adventure vol 4 (2017) by Komiku, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://archive.org/details/Komiku-Its_Time_For_Adventure_Vol4)
 - Harmony (2020) by Gurdonark and Lee Rosevere, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://archive.org/details/Gurdonark_LeeRosevere_Harmony)
+- Particular Streams Remixes (2008) by Various Artists, [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/), [source](https://archive.org/details/ParticularStreamsRemixes)
 - The Run by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
 - Take Me Out to the Ball Game (1908), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.loc.gov/item/jukebox-730655/)
 
