@@ -48,6 +48,7 @@ These files appear in JellyRock's screenshots, scaled to fit the screen. Some fi
 - Space to Ground 227 (2018), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - Space to Ground 228 (2018), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - NASA ScienceCasts: Station Science 101: Earth Observation from the Space Station (2024), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- NASA Explorers: Seeing Through Smoke (2019), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - NASA Explorers: Orbiting Laboratory (2020), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - Mars Report: Earth to Mars: How NASA Keeps Curiosity Connected (2024), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - Webb Journey to Space: Webb Journey to Space EP1 (2021), [Public domain](http://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
@@ -55,6 +56,15 @@ These files appear in JellyRock's screenshots, scaled to fit the screen. Some fi
 ## People
 
 - Max Schreck (1922), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Max_Schreck_1922.jpg)
+- Gustav von Wangenheim (1922), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Gustav_von_Wangenheim_1922.jpg)
+- Greta Schröder (1919) by Ernst Reichardt, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:GretaSchroeder1919.jpg)
+- Alexander Granach (1920) by Anny Eberth, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Alexander_Granach_by_Eberth.jpg)
+- F. W. Murnau (1922) by Anny Eberth, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Murnau_1922.jpg)
+- Judith O'Dea (1968) by George A. Romero, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Judith_O%27Dea_clutching_grave_in_Night_of_the_Living_Dead_bw.jpg)
+- Duane Jones (1968) by George A. Romero, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Duane_Jones_as_Ben_in_Night_of_the_Living_Dead_bw.jpg)
+- Marilyn Eastman (1968) by George A. Romero, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Marilyn_Eastman_as_Helen_Cooper_in_Night_of_the_Living_Dead.png)
+- Karl Hardman (1968) by George A. Romero, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Karl_Hardman_as_Harry_Cooper_in_Night_of_the_Living_Dead.png)
+- George A. Romero (2008) by Kevin Stanchfield, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:George_A._Romero_%282447706143%29.jpg)
 
 ## Music
 
