@@ -34,6 +34,7 @@
     "subtitlePanel",
     "subtitleLanguages",
     "movieDeleteQuestion",
+    "subtitleDeleteQuestion",
     "moviesLibraryGrid",
     "moviesLibraryDense",
     "moviesLibraryLarge",
@@ -77,7 +78,21 @@
     "musicArtistDetails",
     "audioDetails",
     "playlistDetails",
-    "personDetails"
+    "personDetails",
+    "movieOverview",
+    "movieVersionMenu",
+    "movieAudioMenu",
+    "movieSubtitleMenu",
+    "movieTrailerButton",
+    "seriesSeasons",
+    "seasonEpisodes",
+    "movieChapters",
+    "movieParts",
+    "movieCast",
+    "movieSpecialFeatures",
+    "movieCollections",
+    "movieSimilar",
+    "collectionDetails"
   ],
   "storeScreens": [
     "userSelect",
@@ -371,6 +386,10 @@
           "caption": "Delete confirmation"
         },
         {
+          "name": "subtitleDeleteQuestion",
+          "caption": "Subtitle delete confirmation"
+        },
+        {
           "name": "seriesDetails",
           "caption": "Series details"
         },
@@ -401,6 +420,62 @@
         {
           "name": "personDetails",
           "caption": "Cast member details"
+        },
+        {
+          "name": "movieOverview",
+          "caption": "Full overview"
+        },
+        {
+          "name": "movieVersionMenu",
+          "caption": "Version menu"
+        },
+        {
+          "name": "movieAudioMenu",
+          "caption": "Audio menu"
+        },
+        {
+          "name": "movieSubtitleMenu",
+          "caption": "Subtitle menu"
+        },
+        {
+          "name": "movieTrailerButton",
+          "caption": "Trailer button"
+        },
+        {
+          "name": "seriesSeasons",
+          "caption": "Seasons of a show"
+        },
+        {
+          "name": "seasonEpisodes",
+          "caption": "Episodes of a season"
+        },
+        {
+          "name": "movieChapters",
+          "caption": "Chapters"
+        },
+        {
+          "name": "movieParts",
+          "caption": "Additional parts"
+        },
+        {
+          "name": "movieCast",
+          "caption": "Cast and crew"
+        },
+        {
+          "name": "movieSpecialFeatures",
+          "caption": "Special features"
+        },
+        {
+          "name": "movieCollections",
+          "caption": "Collections a movie is in"
+        },
+        {
+          "name": "movieSimilar",
+          "caption": "More like this"
+        },
+        {
+          "name": "collectionDetails",
+          "caption": "Collection details"
         }
       ]
     }
