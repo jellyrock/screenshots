@@ -174,18 +174,43 @@ The films, music and photos in these images are openly licensed or public domain
   </tr>
   <tr>
     <td align="center" valign="top"><a href="en_US/movieDeleteQuestion.webp"><img src="en_US/movieDeleteQuestion.webp" width="260" alt="Delete confirmation"></a><br>Delete confirmation</td>
+    <td align="center" valign="top"><a href="en_US/subtitleDeleteQuestion.webp"><img src="en_US/subtitleDeleteQuestion.webp" width="260" alt="Subtitle delete confirmation"></a><br>Subtitle delete confirmation</td>
     <td align="center" valign="top"><a href="en_US/seriesDetails.webp"><img src="en_US/seriesDetails.webp" width="260" alt="Series details"></a><br>Series details</td>
-    <td align="center" valign="top"><a href="en_US/seasonDetails.webp"><img src="en_US/seasonDetails.webp" width="260" alt="Season details"></a><br>Season details</td>
   </tr>
   <tr>
+    <td align="center" valign="top"><a href="en_US/seasonDetails.webp"><img src="en_US/seasonDetails.webp" width="260" alt="Season details"></a><br>Season details</td>
     <td align="center" valign="top"><a href="en_US/episodeDetails.webp"><img src="en_US/episodeDetails.webp" width="260" alt="Episode details"></a><br>Episode details</td>
     <td align="center" valign="top"><a href="en_US/musicAlbumDetails.webp"><img src="en_US/musicAlbumDetails.webp" width="260" alt="Album details"></a><br>Album details</td>
-    <td align="center" valign="top"><a href="en_US/musicArtistDetails.webp"><img src="en_US/musicArtistDetails.webp" width="260" alt="Artist details"></a><br>Artist details</td>
   </tr>
   <tr>
+    <td align="center" valign="top"><a href="en_US/musicArtistDetails.webp"><img src="en_US/musicArtistDetails.webp" width="260" alt="Artist details"></a><br>Artist details</td>
     <td align="center" valign="top"><a href="en_US/audioDetails.webp"><img src="en_US/audioDetails.webp" width="260" alt="Song details"></a><br>Song details</td>
     <td align="center" valign="top"><a href="en_US/playlistDetails.webp"><img src="en_US/playlistDetails.webp" width="260" alt="Playlist details"></a><br>Playlist details</td>
+  </tr>
+  <tr>
     <td align="center" valign="top"><a href="en_US/personDetails.webp"><img src="en_US/personDetails.webp" width="260" alt="Cast member details"></a><br>Cast member details</td>
+    <td align="center" valign="top"><a href="en_US/movieOverview.webp"><img src="en_US/movieOverview.webp" width="260" alt="Full overview"></a><br>Full overview</td>
+    <td align="center" valign="top"><a href="en_US/movieVersionMenu.webp"><img src="en_US/movieVersionMenu.webp" width="260" alt="Version menu"></a><br>Version menu</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/movieAudioMenu.webp"><img src="en_US/movieAudioMenu.webp" width="260" alt="Audio menu"></a><br>Audio menu</td>
+    <td align="center" valign="top"><a href="en_US/movieSubtitleMenu.webp"><img src="en_US/movieSubtitleMenu.webp" width="260" alt="Subtitle menu"></a><br>Subtitle menu</td>
+    <td align="center" valign="top"><a href="en_US/movieTrailerButton.webp"><img src="en_US/movieTrailerButton.webp" width="260" alt="Trailer button"></a><br>Trailer button</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/seriesSeasons.webp"><img src="en_US/seriesSeasons.webp" width="260" alt="Seasons of a show"></a><br>Seasons of a show</td>
+    <td align="center" valign="top"><a href="en_US/seasonEpisodes.webp"><img src="en_US/seasonEpisodes.webp" width="260" alt="Episodes of a season"></a><br>Episodes of a season</td>
+    <td align="center" valign="top"><a href="en_US/movieChapters.webp"><img src="en_US/movieChapters.webp" width="260" alt="Chapters"></a><br>Chapters</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/movieParts.webp"><img src="en_US/movieParts.webp" width="260" alt="Additional parts"></a><br>Additional parts</td>
+    <td align="center" valign="top"><a href="en_US/movieCast.webp"><img src="en_US/movieCast.webp" width="260" alt="Cast and crew"></a><br>Cast and crew</td>
+    <td align="center" valign="top"><a href="en_US/movieSpecialFeatures.webp"><img src="en_US/movieSpecialFeatures.webp" width="260" alt="Special features"></a><br>Special features</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/movieCollections.webp"><img src="en_US/movieCollections.webp" width="260" alt="Collections a movie is in"></a><br>Collections a movie is in</td>
+    <td align="center" valign="top"><a href="en_US/movieSimilar.webp"><img src="en_US/movieSimilar.webp" width="260" alt="More like this"></a><br>More like this</td>
+    <td align="center" valign="top"><a href="en_US/collectionDetails.webp"><img src="en_US/collectionDetails.webp" width="260" alt="Collection details"></a><br>Collection details</td>
   </tr>
 </table>
 
