@@ -120,3 +120,12 @@ These files appear in JellyRock's screenshots, scaled to fit the screen. Some fi
 - View Apollo 11 Lunar Module as it rested on lunar surface (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - View of plaque Apollo 11 astronauts left on moon (1969), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 - Earth Observations taken by Expedition 44 crewmember (2015), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+## TV guide
+
+- Night Garden (2022) by Pseudopanax, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Flowering_cherry_trees_in_Aston_Norwood_Gardens_lit_up_purple_at_night_surrounding_path_towards_bridge.jpg)
+- Copper Valley (2014) by tomkranz, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://commons.wikimedia.org/wiki/File:Arizona_Town_On_Mountain.jpg)
+- Field Notes (2015) by Olympic National Park, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Moss_shadow_hoh_creek_green_cbubar_2015_(23110313371).jpg)
+- Signal Hill (2007) by Tony Wills, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), [source](https://commons.wikimedia.org/wiki/File:Microwave_tower_silhouette-2.jpg)
+- Harbor Lights (2019) by Sonse, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:Farol_de_Belém_at_Sunset,_Belém_Lighthouse,_Tagus_River_(50656270923).jpg)
+- Eddie's Garage (2012) by Evo Flash, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:Connemara_2012_(7342903072).jpg)

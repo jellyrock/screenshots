@@ -161,6 +161,21 @@ The films, music and photos in these images are openly licensed or public domain
   <tr>
     <td align="center" valign="top"><a href="en_US/liveTvChannels.webp"><img src="en_US/liveTvChannels.webp" width="260" alt="TV channels"></a><br>TV channels</td>
     <td align="center" valign="top"><a href="en_US/liveTvGuide.webp"><img src="en_US/liveTvGuide.webp" width="260" alt="TV guide"></a><br>TV guide</td>
+    <td align="center" valign="top"><a href="en_US/guideProgramDetails.webp"><img src="en_US/guideProgramDetails.webp" width="260" alt="A program's details in the TV guide"></a><br>A program's details in the TV guide</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/guideFavorites.webp"><img src="en_US/guideFavorites.webp" width="260" alt="Favorite channels in the TV guide"></a><br>Favorite channels in the TV guide</td>
+    <td align="center" valign="top"><a href="en_US/guideVoiceSearch.webp"><img src="en_US/guideVoiceSearch.webp" width="260" alt="Voice search in the TV guide"></a><br>Voice search in the TV guide</td>
+    <td align="center" valign="top"><a href="en_US/channelPage.webp"><img src="en_US/channelPage.webp" width="260" alt="A channel's page"></a><br>A channel's page</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/programPage.webp"><img src="en_US/programPage.webp" width="260" alt="A program's page"></a><br>A program's page</td>
+    <td align="center" valign="top"><a href="en_US/homeOnNow.webp"><img src="en_US/homeOnNow.webp" width="260" alt="On Now on Home"></a><br>On Now on Home</td>
+    <td align="center" valign="top"><a href="en_US/homeActiveRecordings.webp"><img src="en_US/homeActiveRecordings.webp" width="260" alt="Active recordings on Home"></a><br>Active recordings on Home</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/recordingPage.webp"><img src="en_US/recordingPage.webp" width="260" alt="A recording's page"></a><br>A recording's page</td>
+    <td align="center" valign="top"><a href="en_US/searchPrograms.webp"><img src="en_US/searchPrograms.webp" width="260" alt="TV programs in Search"></a><br>TV programs in Search</td>
   </tr>
 </table>
 
