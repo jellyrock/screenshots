@@ -71,6 +71,15 @@
     "homeVideosLibrary",
     "liveTvChannels",
     "liveTvGuide",
+    "guideProgramDetails",
+    "guideFavorites",
+    "guideVoiceSearch",
+    "channelPage",
+    "programPage",
+    "homeOnNow",
+    "homeActiveRecordings",
+    "recordingPage",
+    "searchPrograms",
     "seriesDetails",
     "seasonDetails",
     "episodeDetails",
@@ -362,6 +371,42 @@
         {
           "name": "liveTvGuide",
           "caption": "TV guide"
+        },
+        {
+          "name": "guideProgramDetails",
+          "caption": "A program's details in the TV guide"
+        },
+        {
+          "name": "guideFavorites",
+          "caption": "Favorite channels in the TV guide"
+        },
+        {
+          "name": "guideVoiceSearch",
+          "caption": "Voice search in the TV guide"
+        },
+        {
+          "name": "channelPage",
+          "caption": "A channel's page"
+        },
+        {
+          "name": "programPage",
+          "caption": "A program's page"
+        },
+        {
+          "name": "homeOnNow",
+          "caption": "On Now on Home"
+        },
+        {
+          "name": "homeActiveRecordings",
+          "caption": "Active recordings on Home"
+        },
+        {
+          "name": "recordingPage",
+          "caption": "A recording's page"
+        },
+        {
+          "name": "searchPrograms",
+          "caption": "TV programs in Search"
         }
       ]
     },
