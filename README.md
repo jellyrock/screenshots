@@ -169,11 +169,17 @@ The films, music and photos in these images are openly licensed or public domain
     <td align="center" valign="top"><a href="en_US/channelPage.webp"><img src="en_US/channelPage.webp" width="260" alt="A channel's page"></a><br>A channel's page</td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="en_US/programPage.webp"><img src="en_US/programPage.webp" width="260" alt="A program's page"></a><br>A program's page</td>
-    <td align="center" valign="top"><a href="en_US/homeOnNow.webp"><img src="en_US/homeOnNow.webp" width="260" alt="On Now on Home"></a><br>On Now on Home</td>
-    <td align="center" valign="top"><a href="en_US/homeActiveRecordings.webp"><img src="en_US/homeActiveRecordings.webp" width="260" alt="Active recordings on Home"></a><br>Active recordings on Home</td>
+    <td align="center" valign="top"><a href="en_US/livePlayer.webp"><img src="en_US/livePlayer.webp" width="260" alt="Watching a live channel"></a><br>Watching a live channel</td>
+    <td align="center" valign="top"><a href="en_US/liveChangeChannel.webp"><img src="en_US/liveChangeChannel.webp" width="260" alt="Changing the channel"></a><br>Changing the channel</td>
+    <td align="center" valign="top"><a href="en_US/liveBehind.webp"><img src="en_US/liveBehind.webp" width="260" alt="Going back to live"></a><br>Going back to live</td>
   </tr>
   <tr>
+    <td align="center" valign="top"><a href="en_US/liveChannelStopped.webp"><img src="en_US/liveChannelStopped.webp" width="260" alt="A channel that stopped"></a><br>A channel that stopped</td>
+    <td align="center" valign="top"><a href="en_US/programPage.webp"><img src="en_US/programPage.webp" width="260" alt="A program's page"></a><br>A program's page</td>
+    <td align="center" valign="top"><a href="en_US/homeOnNow.webp"><img src="en_US/homeOnNow.webp" width="260" alt="On Now on Home"></a><br>On Now on Home</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeActiveRecordings.webp"><img src="en_US/homeActiveRecordings.webp" width="260" alt="Active recordings on Home"></a><br>Active recordings on Home</td>
     <td align="center" valign="top"><a href="en_US/recordingPage.webp"><img src="en_US/recordingPage.webp" width="260" alt="A recording's page"></a><br>A recording's page</td>
     <td align="center" valign="top"><a href="en_US/searchPrograms.webp"><img src="en_US/searchPrograms.webp" width="260" alt="TV programs in Search"></a><br>TV programs in Search</td>
   </tr>
