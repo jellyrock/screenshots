@@ -75,6 +75,10 @@
     "guideFavorites",
     "guideVoiceSearch",
     "channelPage",
+    "livePlayer",
+    "liveChangeChannel",
+    "liveBehind",
+    "liveChannelStopped",
     "programPage",
     "homeOnNow",
     "homeActiveRecordings",
@@ -387,6 +391,22 @@
         {
           "name": "channelPage",
           "caption": "A channel's page"
+        },
+        {
+          "name": "livePlayer",
+          "caption": "Watching a live channel"
+        },
+        {
+          "name": "liveChangeChannel",
+          "caption": "Changing the channel"
+        },
+        {
+          "name": "liveBehind",
+          "caption": "Going back to live"
+        },
+        {
+          "name": "liveChannelStopped",
+          "caption": "A channel that stopped"
         },
         {
           "name": "programPage",
