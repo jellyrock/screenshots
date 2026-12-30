@@ -27,6 +27,11 @@
     "osd",
     "trickplay",
     "osdGearMenu",
+    "playerChapters",
+    "playerVersions",
+    "playerAudio",
+    "playerSubtitles",
+    "playbackInfo",
     "settings",
     "search",
     "searchTyping",
@@ -173,6 +178,26 @@
         {
           "name": "osdGearMenu",
           "caption": "Playback settings menu"
+        },
+        {
+          "name": "playerChapters",
+          "caption": "Chapter list"
+        },
+        {
+          "name": "playerVersions",
+          "caption": "Switching the version while watching"
+        },
+        {
+          "name": "playerAudio",
+          "caption": "Switching the audio track while watching"
+        },
+        {
+          "name": "playerSubtitles",
+          "caption": "Switching subtitles while watching"
+        },
+        {
+          "name": "playbackInfo",
+          "caption": "Playback info"
         }
       ]
     },
