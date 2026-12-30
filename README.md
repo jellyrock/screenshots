@@ -46,6 +46,15 @@ The films, music and photos in these images are openly licensed or public domain
     <td align="center" valign="top"><a href="en_US/trickplay.webp"><img src="en_US/trickplay.webp" width="260" alt="Seek preview"></a><br>Seek preview</td>
     <td align="center" valign="top"><a href="en_US/osdGearMenu.webp"><img src="en_US/osdGearMenu.webp" width="260" alt="Playback settings menu"></a><br>Playback settings menu</td>
   </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/playerChapters.webp"><img src="en_US/playerChapters.webp" width="260" alt="Chapter list"></a><br>Chapter list</td>
+    <td align="center" valign="top"><a href="en_US/playerVersions.webp"><img src="en_US/playerVersions.webp" width="260" alt="Switching the version while watching"></a><br>Switching the version while watching</td>
+    <td align="center" valign="top"><a href="en_US/playerAudio.webp"><img src="en_US/playerAudio.webp" width="260" alt="Switching the audio track while watching"></a><br>Switching the audio track while watching</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/playerSubtitles.webp"><img src="en_US/playerSubtitles.webp" width="260" alt="Switching subtitles while watching"></a><br>Switching subtitles while watching</td>
+    <td align="center" valign="top"><a href="en_US/playbackInfo.webp"><img src="en_US/playbackInfo.webp" width="260" alt="Playback info"></a><br>Playback info</td>
+  </tr>
 </table>
 
 ## Movies
