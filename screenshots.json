@@ -32,6 +32,13 @@
     "playerAudio",
     "playerSubtitles",
     "playbackInfo",
+    "slowStart",
+    "nothingToPlay",
+    "skipIntro",
+    "nextEpisode",
+    "stillWatching",
+    "playbackError",
+    "playbackErrorDetails",
     "settings",
     "search",
     "searchTyping",
@@ -198,6 +205,34 @@
         {
           "name": "playbackInfo",
           "caption": "Playback info"
+        },
+        {
+          "name": "slowStart",
+          "caption": "A video that is slow to start"
+        },
+        {
+          "name": "nothingToPlay",
+          "caption": "Nothing to play"
+        },
+        {
+          "name": "skipIntro",
+          "caption": "Skipping an intro"
+        },
+        {
+          "name": "nextEpisode",
+          "caption": "Playing the next episode"
+        },
+        {
+          "name": "stillWatching",
+          "caption": "Are you still watching?"
+        },
+        {
+          "name": "playbackError",
+          "caption": "A video that could not play"
+        },
+        {
+          "name": "playbackErrorDetails",
+          "caption": "Why a video could not play"
         }
       ]
     },

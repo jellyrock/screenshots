@@ -54,6 +54,17 @@ The films, music and photos in these images are openly licensed or public domain
   <tr>
     <td align="center" valign="top"><a href="en_US/playerSubtitles.webp"><img src="en_US/playerSubtitles.webp" width="260" alt="Switching subtitles while watching"></a><br>Switching subtitles while watching</td>
     <td align="center" valign="top"><a href="en_US/playbackInfo.webp"><img src="en_US/playbackInfo.webp" width="260" alt="Playback info"></a><br>Playback info</td>
+    <td align="center" valign="top"><a href="en_US/slowStart.webp"><img src="en_US/slowStart.webp" width="260" alt="A video that is slow to start"></a><br>A video that is slow to start</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/nothingToPlay.webp"><img src="en_US/nothingToPlay.webp" width="260" alt="Nothing to play"></a><br>Nothing to play</td>
+    <td align="center" valign="top"><a href="en_US/skipIntro.webp"><img src="en_US/skipIntro.webp" width="260" alt="Skipping an intro"></a><br>Skipping an intro</td>
+    <td align="center" valign="top"><a href="en_US/nextEpisode.webp"><img src="en_US/nextEpisode.webp" width="260" alt="Playing the next episode"></a><br>Playing the next episode</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/stillWatching.webp"><img src="en_US/stillWatching.webp" width="260" alt="Are you still watching?"></a><br>Are you still watching?</td>
+    <td align="center" valign="top"><a href="en_US/playbackError.webp"><img src="en_US/playbackError.webp" width="260" alt="A video that could not play"></a><br>A video that could not play</td>
+    <td align="center" valign="top"><a href="en_US/playbackErrorDetails.webp"><img src="en_US/playbackErrorDetails.webp" width="260" alt="Why a video could not play"></a><br>Why a video could not play</td>
   </tr>
 </table>
 
