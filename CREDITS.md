@@ -1,4 +1,4 @@
-These files appear in JellyRock's screenshots, scaled to fit the screen. Some films and episodes are shown with subtitle or audio tracks added, split in two, at a smaller size, or as short excerpts.
+These files appear in JellyRock's screenshots, scaled to fit the screen. Some films and episodes are shown with subtitle or audio tracks added, split in two, at a smaller size, or as short excerpts. The backdrops of music artists are cropped.
 
 ## Movies
 
@@ -101,6 +101,13 @@ These files appear in JellyRock's screenshots, scaled to fit the screen. Some fi
 - Particular Streams Remixes (2008) by Various Artists, [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/), [source](https://archive.org/details/ParticularStreamsRemixes)
 - The Run by Kai Engel, [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), [source](https://archive.org/details/KaiEngelTheRun)
 - Take Me Out to the Ball Game (1908), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.loc.gov/item/jukebox-730655/)
+
+## Backdrops
+
+- Shanghai and the East China coast at night (2020) by NASA, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Eight Views of Kanazawa at Night (1857) by Utagawa Hiroshige, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Hiroshige,_Coastal_landscape_in_moonlight.jpg)
+- Monkeys Playing Cards by Abraham Teniers (attributed), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Abraham_Teniers_(attr)_Monkeys_playing_cards.jpg)
+- Boston and New York at the Polo Grounds (1910) by Bain News Service, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Game_between_Boston_NL_and_New_York_NL_at_Polo_Grounds_(baseball)_LCCN2014687903.jpg)
 
 ## Photos
 
