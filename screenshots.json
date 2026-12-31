@@ -39,6 +39,10 @@
     "stillWatching",
     "playbackError",
     "playbackErrorDetails",
+    "nowPlaying",
+    "musicSeek",
+    "musicRepeat",
+    "musicScreensaver",
     "settings",
     "search",
     "searchTyping",
@@ -328,6 +332,22 @@
       "id": "music",
       "title": "Music",
       "screens": [
+        {
+          "name": "nowPlaying",
+          "caption": "Now playing"
+        },
+        {
+          "name": "musicSeek",
+          "caption": "Moving to another point in a song"
+        },
+        {
+          "name": "musicRepeat",
+          "caption": "Repeating one song"
+        },
+        {
+          "name": "musicScreensaver",
+          "caption": "The screensaver while music plays"
+        },
         {
           "name": "musicLibraryAlbumArtists",
           "caption": "Album artists"

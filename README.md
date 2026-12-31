@@ -115,16 +115,22 @@ The films, music and photos in these images are openly licensed or public domain
 
 <table>
   <tr>
+    <td align="center" valign="top"><a href="en_US/nowPlaying.webp"><img src="en_US/nowPlaying.webp" width="260" alt="Now playing"></a><br>Now playing</td>
+    <td align="center" valign="top"><a href="en_US/musicSeek.webp"><img src="en_US/musicSeek.webp" width="260" alt="Moving to another point in a song"></a><br>Moving to another point in a song</td>
+    <td align="center" valign="top"><a href="en_US/musicRepeat.webp"><img src="en_US/musicRepeat.webp" width="260" alt="Repeating one song"></a><br>Repeating one song</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/musicScreensaver.webp"><img src="en_US/musicScreensaver.webp" width="260" alt="The screensaver while music plays"></a><br>The screensaver while music plays</td>
     <td align="center" valign="top"><a href="en_US/musicLibraryAlbumArtists.webp"><img src="en_US/musicLibraryAlbumArtists.webp" width="260" alt="Album artists"></a><br>Album artists</td>
     <td align="center" valign="top"><a href="en_US/musicLibraryAlbums.webp"><img src="en_US/musicLibraryAlbums.webp" width="260" alt="Albums"></a><br>Albums</td>
-    <td align="center" valign="top"><a href="en_US/musicLibraryArtists.webp"><img src="en_US/musicLibraryArtists.webp" width="260" alt="Artists"></a><br>Artists</td>
   </tr>
   <tr>
+    <td align="center" valign="top"><a href="en_US/musicLibraryArtists.webp"><img src="en_US/musicLibraryArtists.webp" width="260" alt="Artists"></a><br>Artists</td>
     <td align="center" valign="top"><a href="en_US/musicLibraryGenres.webp"><img src="en_US/musicLibraryGenres.webp" width="260" alt="Music genres"></a><br>Music genres</td>
     <td align="center" valign="top"><a href="en_US/musicLibraryGearMenu.webp"><img src="en_US/musicLibraryGearMenu.webp" width="260" alt="Music settings menu"></a><br>Music settings menu</td>
-    <td align="center" valign="top"><a href="en_US/musicLibrarySortMenu.webp"><img src="en_US/musicLibrarySortMenu.webp" width="260" alt="Music sort menu"></a><br>Music sort menu</td>
   </tr>
   <tr>
+    <td align="center" valign="top"><a href="en_US/musicLibrarySortMenu.webp"><img src="en_US/musicLibrarySortMenu.webp" width="260" alt="Music sort menu"></a><br>Music sort menu</td>
     <td align="center" valign="top"><a href="en_US/musicLibraryFilterMenu.webp"><img src="en_US/musicLibraryFilterMenu.webp" width="260" alt="Music filter menu"></a><br>Music filter menu</td>
   </tr>
 </table>
