@@ -162,6 +162,7 @@ The films, music and photos in these images are openly licensed or public domain
   <tr>
     <td align="center" valign="top"><a href="en_US/musicVideosLibrary.webp"><img src="en_US/musicVideosLibrary.webp" width="260" alt="Music videos tab"></a><br>Music videos tab</td>
     <td align="center" valign="top"><a href="en_US/musicVideosFolders.webp"><img src="en_US/musicVideosFolders.webp" width="260" alt="Music video folders"></a><br>Music video folders</td>
+    <td align="center" valign="top"><a href="en_US/musicVideoDetails.webp"><img src="en_US/musicVideoDetails.webp" width="260" alt="A music video's page"></a><br>A music video's page</td>
   </tr>
 </table>
 
@@ -183,6 +184,7 @@ The films, music and photos in these images are openly licensed or public domain
 <table>
   <tr>
     <td align="center" valign="top"><a href="en_US/homeVideosLibrary.webp"><img src="en_US/homeVideosLibrary.webp" width="260" alt="A folder of home videos"></a><br>A folder of home videos</td>
+    <td align="center" valign="top"><a href="en_US/homeVideoDetails.webp"><img src="en_US/homeVideoDetails.webp" width="260" alt="A home video's page"></a><br>A home video's page</td>
   </tr>
 </table>
 
