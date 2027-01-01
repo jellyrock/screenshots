@@ -106,6 +106,7 @@
     "musicAlbumDetails",
     "musicArtistDetails",
     "audioDetails",
+    "songLyrics",
     "playlistDetails",
     "personDetails",
     "movieOverview",
@@ -557,6 +558,10 @@
         {
           "name": "audioDetails",
           "caption": "Song details"
+        },
+        {
+          "name": "songLyrics",
+          "caption": "A song's lyrics"
         },
         {
           "name": "playlistDetails",
