@@ -84,6 +84,9 @@
     "musicVideosLibrary",
     "musicVideosFolders",
     "photosLibrary",
+    "photoAlbum",
+    "photoPage",
+    "photoViewer",
     "homeVideosLibrary",
     "liveTvChannels",
     "liveTvGuide",
@@ -432,6 +435,18 @@
         {
           "name": "photosLibrary",
           "caption": "Photos library"
+        },
+        {
+          "name": "photoAlbum",
+          "caption": "A photo album's page"
+        },
+        {
+          "name": "photoPage",
+          "caption": "A photo's page"
+        },
+        {
+          "name": "photoViewer",
+          "caption": "A photo on the whole screen"
         }
       ]
     },
