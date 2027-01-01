@@ -83,11 +83,13 @@
     "collectionsLibrary",
     "musicVideosLibrary",
     "musicVideosFolders",
+    "musicVideoDetails",
     "photosLibrary",
     "photoAlbum",
     "photoPage",
     "photoViewer",
     "homeVideosLibrary",
+    "homeVideoDetails",
     "liveTvChannels",
     "liveTvGuide",
     "guideProgramDetails",
@@ -425,6 +427,10 @@
         {
           "name": "musicVideosFolders",
           "caption": "Music video folders"
+        },
+        {
+          "name": "musicVideoDetails",
+          "caption": "A music video's page"
         }
       ]
     },
@@ -457,6 +463,10 @@
         {
           "name": "homeVideosLibrary",
           "caption": "A folder of home videos"
+        },
+        {
+          "name": "homeVideoDetails",
+          "caption": "A home video's page"
         }
       ]
     },
