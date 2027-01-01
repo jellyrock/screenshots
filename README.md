@@ -170,6 +170,11 @@ The films, music and photos in these images are openly licensed or public domain
 <table>
   <tr>
     <td align="center" valign="top"><a href="en_US/photosLibrary.webp"><img src="en_US/photosLibrary.webp" width="260" alt="Photos library"></a><br>Photos library</td>
+    <td align="center" valign="top"><a href="en_US/photoAlbum.webp"><img src="en_US/photoAlbum.webp" width="260" alt="A photo album's page"></a><br>A photo album's page</td>
+    <td align="center" valign="top"><a href="en_US/photoPage.webp"><img src="en_US/photoPage.webp" width="260" alt="A photo's page"></a><br>A photo's page</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/photoViewer.webp"><img src="en_US/photoViewer.webp" width="260" alt="A photo on the whole screen"></a><br>A photo on the whole screen</td>
   </tr>
 </table>
 
