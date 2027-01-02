@@ -46,6 +46,14 @@ The films, music and photos in these images are openly licensed or public domain
     <td align="center" valign="top"><a href="en_US/searchTyping.webp"><img src="en_US/searchTyping.webp" width="260" alt="Search while typing"></a><br>Search while typing</td>
     <td align="center" valign="top"><a href="en_US/searchRecent.webp"><img src="en_US/searchRecent.webp" width="260" alt="Recent searches"></a><br>Recent searches</td>
   </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/searchRemoveQuestion.webp"><img src="en_US/searchRemoveQuestion.webp" width="260" alt="Removing a recent search"></a><br>Removing a recent search</td>
+    <td align="center" valign="top"><a href="en_US/searchClearQuestion.webp"><img src="en_US/searchClearQuestion.webp" width="260" alt="Clearing recent searches"></a><br>Clearing recent searches</td>
+    <td align="center" valign="top"><a href="en_US/searchNoResults.webp"><img src="en_US/searchNoResults.webp" width="260" alt="A search that finds nothing"></a><br>A search that finds nothing</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/searchFailed.webp"><img src="en_US/searchFailed.webp" width="260" alt="A search that failed"></a><br>A search that failed</td>
+  </tr>
 </table>
 
 ## Playback

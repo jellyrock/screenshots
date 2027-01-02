@@ -53,6 +53,10 @@
     "search",
     "searchTyping",
     "searchRecent",
+    "searchRemoveQuestion",
+    "searchClearQuestion",
+    "searchNoResults",
+    "searchFailed",
     "subtitlePanel",
     "subtitleLanguages",
     "movieDeleteQuestion",
@@ -207,6 +211,22 @@
         {
           "name": "searchRecent",
           "caption": "Recent searches"
+        },
+        {
+          "name": "searchRemoveQuestion",
+          "caption": "Removing a recent search"
+        },
+        {
+          "name": "searchClearQuestion",
+          "caption": "Clearing recent searches"
+        },
+        {
+          "name": "searchNoResults",
+          "caption": "A search that finds nothing"
+        },
+        {
+          "name": "searchFailed",
+          "caption": "A search that failed"
         }
       ]
     },
