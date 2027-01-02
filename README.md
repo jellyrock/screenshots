@@ -23,8 +23,18 @@ The films, music and photos in these images are openly licensed or public domain
 <table>
   <tr>
     <td align="center" valign="top"><a href="en_US/serverSelect.webp"><img src="en_US/serverSelect.webp" width="260" alt="Server select"></a><br>Server select</td>
+    <td align="center" valign="top"><a href="en_US/serverDelete.webp"><img src="en_US/serverDelete.webp" width="260" alt="Delete a saved server"></a><br>Delete a saved server</td>
+    <td align="center" valign="top"><a href="en_US/serverUnreachable.webp"><img src="en_US/serverUnreachable.webp" width="260" alt="A server that can't be reached"></a><br>A server that can't be reached</td>
+  </tr>
+  <tr>
     <td align="center" valign="top"><a href="en_US/userSelect.webp"><img src="en_US/userSelect.webp" width="260" alt="User select"></a><br>User select</td>
+    <td align="center" valign="top"><a href="en_US/userSelectEmpty.webp"><img src="en_US/userSelectEmpty.webp" width="260" alt="User select with no users"></a><br>User select with no users</td>
+    <td align="center" valign="top"><a href="en_US/signIn.webp"><img src="en_US/signIn.webp" width="260" alt="Sign in with a password"></a><br>Sign in with a password</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/quickConnect.webp"><img src="en_US/quickConnect.webp" width="260" alt="Quick Connect"></a><br>Quick Connect</td>
     <td align="center" valign="top"><a href="en_US/home.webp"><img src="en_US/home.webp" width="260" alt="Home"></a><br>Home</td>
+    <td align="center" valign="top"><a href="en_US/userMenu.webp"><img src="en_US/userMenu.webp" width="260" alt="User menu"></a><br>User menu</td>
   </tr>
   <tr>
     <td align="center" valign="top"><a href="en_US/homeGearMenu.webp"><img src="en_US/homeGearMenu.webp" width="260" alt="Home settings menu"></a><br>Home settings menu</td>
