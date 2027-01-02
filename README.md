@@ -39,6 +39,21 @@ The films, music and photos in these images are openly licensed or public domain
   <tr>
     <td align="center" valign="top"><a href="en_US/homeGearMenu.webp"><img src="en_US/homeGearMenu.webp" width="260" alt="Home settings menu"></a><br>Home settings menu</td>
     <td align="center" valign="top"><a href="en_US/homeFavorites.webp"><img src="en_US/homeFavorites.webp" width="260" alt="Favorites on Home"></a><br>Favorites on Home</td>
+    <td align="center" valign="top"><a href="en_US/homeRecentlyAdded.webp"><img src="en_US/homeRecentlyAdded.webp" width="260" alt="Recently Added on Home"></a><br>Recently Added on Home</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeRowLimit.webp"><img src="en_US/homeRowLimit.webp" width="260" alt="Home rows limited to 8 items"></a><br>Home rows limited to 8 items</td>
+    <td align="center" valign="top"><a href="en_US/homeEpisodeImages.webp"><img src="en_US/homeEpisodeImages.webp" width="260" alt="Episode images in Next Up"></a><br>Episode images in Next Up</td>
+    <td align="center" valign="top"><a href="en_US/homeRewatching.webp"><img src="en_US/homeRewatching.webp" width="260" alt="A show you are watching again in Next Up"></a><br>A show you are watching again in Next Up</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeNextUpDays.webp"><img src="en_US/homeNextUpDays.webp" width="260" alt="How long a show stays in Next Up"></a><br>How long a show stays in Next Up</td>
+    <td align="center" valign="top"><a href="en_US/homeOriginalLayout.webp"><img src="en_US/homeOriginalLayout.webp" width="260" alt="Home in the original layout"></a><br>Home in the original layout</td>
+    <td align="center" valign="top"><a href="en_US/homeWebOrder.webp"><img src="en_US/homeWebOrder.webp" width="260" alt="Home in your web client's order"></a><br>Home in your web client's order</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeRowFailed.webp"><img src="en_US/homeRowFailed.webp" width="260" alt="A Home row that couldn't load"></a><br>A Home row that couldn't load</td>
+    <td align="center" valign="top"><a href="en_US/homeExit.webp"><img src="en_US/homeExit.webp" width="260" alt="Leaving JellyRock"></a><br>Leaving JellyRock</td>
     <td align="center" valign="top"><a href="en_US/settings.webp"><img src="en_US/settings.webp" width="260" alt="Settings"></a><br>Settings</td>
   </tr>
   <tr>

@@ -28,6 +28,15 @@
     "userMenu",
     "homeGearMenu",
     "homeFavorites",
+    "homeRecentlyAdded",
+    "homeRowLimit",
+    "homeEpisodeImages",
+    "homeRewatching",
+    "homeNextUpDays",
+    "homeOriginalLayout",
+    "homeWebOrder",
+    "homeRowFailed",
+    "homeExit",
     "libraryGrid",
     "movieDetails",
     "osd",
@@ -195,6 +204,42 @@
         {
           "name": "homeFavorites",
           "caption": "Favorites on Home"
+        },
+        {
+          "name": "homeRecentlyAdded",
+          "caption": "Recently Added on Home"
+        },
+        {
+          "name": "homeRowLimit",
+          "caption": "Home rows limited to 8 items"
+        },
+        {
+          "name": "homeEpisodeImages",
+          "caption": "Episode images in Next Up"
+        },
+        {
+          "name": "homeRewatching",
+          "caption": "A show you are watching again in Next Up"
+        },
+        {
+          "name": "homeNextUpDays",
+          "caption": "How long a show stays in Next Up"
+        },
+        {
+          "name": "homeOriginalLayout",
+          "caption": "Home in the original layout"
+        },
+        {
+          "name": "homeWebOrder",
+          "caption": "Home in your web client's order"
+        },
+        {
+          "name": "homeRowFailed",
+          "caption": "A Home row that couldn't load"
+        },
+        {
+          "name": "homeExit",
+          "caption": "Leaving JellyRock"
         },
         {
           "name": "settings",
