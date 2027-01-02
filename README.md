@@ -304,6 +304,59 @@ The films, music and photos in these images are openly licensed or public domain
   </tr>
 </table>
 
+## Look and language
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeThemeJellyrockBlack.webp"><img src="en_US/homeThemeJellyrockBlack.webp" width="260" alt="The JellyRock (Black) theme"></a><br>The JellyRock (Black) theme</td>
+    <td align="center" valign="top"><a href="en_US/homeThemeEmerald.webp"><img src="en_US/homeThemeEmerald.webp" width="260" alt="The Emerald theme"></a><br>The Emerald theme</td>
+    <td align="center" valign="top"><a href="en_US/homeThemeEmber.webp"><img src="en_US/homeThemeEmber.webp" width="260" alt="The Ember theme"></a><br>The Ember theme</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeThemeRose.webp"><img src="en_US/homeThemeRose.webp" width="260" alt="The Rose theme"></a><br>The Rose theme</td>
+    <td align="center" valign="top"><a href="en_US/homeThemeOcean.webp"><img src="en_US/homeThemeOcean.webp" width="260" alt="The Ocean theme"></a><br>The Ocean theme</td>
+    <td align="center" valign="top"><a href="en_US/homeThemeDusk.webp"><img src="en_US/homeThemeDusk.webp" width="260" alt="The Dusk theme"></a><br>The Dusk theme</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeThemeMidnight.webp"><img src="en_US/homeThemeMidnight.webp" width="260" alt="The Midnight theme"></a><br>The Midnight theme</td>
+    <td align="center" valign="top"><a href="en_US/homeThemeHighContrast.webp"><img src="en_US/homeThemeHighContrast.webp" width="260" alt="The High Contrast theme"></a><br>The High Contrast theme</td>
+    <td align="center" valign="top"><a href="en_US/homeCustomTheme.webp"><img src="en_US/homeCustomTheme.webp" width="260" alt="A theme in your own colors"></a><br>A theme in your own colors</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/movieCustomTheme.webp"><img src="en_US/movieCustomTheme.webp" width="260" alt="Movie details in your own colors"></a><br>Movie details in your own colors</td>
+    <td align="center" valign="top"><a href="en_US/settingReset.webp"><img src="en_US/settingReset.webp" width="260" alt="Resetting one color"></a><br>Resetting one color</td>
+    <td align="center" valign="top"><a href="en_US/homeNoClock.webp"><img src="en_US/homeNoClock.webp" width="260" alt="Home with the clock hidden"></a><br>Home with the clock hidden</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/osdNoClock.webp"><img src="en_US/osdNoClock.webp" width="260" alt="Playback controls with the clock hidden"></a><br>Playback controls with the clock hidden</td>
+    <td align="center" valign="top"><a href="en_US/homeNoBackdrop.webp"><img src="en_US/homeNoBackdrop.webp" width="260" alt="Home with background pictures on details only"></a><br>Home with background pictures on details only</td>
+    <td align="center" valign="top"><a href="en_US/movieNoBackdrop.webp"><img src="en_US/movieNoBackdrop.webp" width="260" alt="Movie details with no background picture"></a><br>Movie details with no background picture</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/movieRatings.webp"><img src="en_US/movieRatings.webp" width="260" alt="Community and critic ratings"></a><br>Community and critic ratings</td>
+    <td align="center" valign="top"><a href="en_US/movieNoRatings.webp"><img src="en_US/movieNoRatings.webp" width="260" alt="Movie details with the ratings hidden"></a><br>Movie details with the ratings hidden</td>
+    <td align="center" valign="top"><a href="en_US/episodeNoRating.webp"><img src="en_US/episodeNoRating.webp" width="260" alt="An episode with its rating hidden"></a><br>An episode with its rating hidden</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/movieNoTagline.webp"><img src="en_US/movieNoTagline.webp" width="260" alt="Movie details with the tagline hidden"></a><br>Movie details with the tagline hidden</td>
+    <td align="center" valign="top"><a href="en_US/episodesBlurred.webp"><img src="en_US/episodesBlurred.webp" width="260" alt="Unwatched episodes blurred"></a><br>Unwatched episodes blurred</td>
+    <td align="center" valign="top"><a href="en_US/tvNoUnwatchedCount.webp"><img src="en_US/tvNoUnwatchedCount.webp" width="260" alt="Shows with no unwatched count"></a><br>Shows with no unwatched count</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/settingsLanguages.webp"><img src="en_US/settingsLanguages.webp" width="260" alt="Finding a language"></a><br>Finding a language</td>
+    <td align="center" valign="top"><a href="en_US/homeLanguage.webp"><img src="en_US/homeLanguage.webp" width="260" alt="Home in Polish"></a><br>Home in Polish</td>
+    <td align="center" valign="top"><a href="en_US/signInLanguage.webp"><img src="en_US/signInLanguage.webp" width="260" alt="Signing in, in Polish"></a><br>Signing in, in Polish</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/homeServerFont.webp"><img src="en_US/homeServerFont.webp" width="260" alt="Home in Georgian, with the server's font"></a><br>Home in Georgian, with the server's font</td>
+    <td align="center" valign="top"><a href="en_US/settingOutOfRange.webp"><img src="en_US/settingOutOfRange.webp" width="260" alt="A number outside its limits"></a><br>A number outside its limits</td>
+    <td align="center" valign="top"><a href="en_US/settingsReset.webp"><img src="en_US/settingsReset.webp" width="260" alt="Resetting every setting"></a><br>Resetting every setting</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="en_US/slowLibrary.webp"><img src="en_US/slowLibrary.webp" width="260" alt="A library that is slow to load"></a><br>A library that is slow to load</td>
+  </tr>
+</table>
+
 ## Using these screenshots
 
 You may use these screenshots, unmodified, to write about, review, teach or link to JellyRock, for example in an article or a video. Resizing and cropping are fine. Link to https://jellyrock.app where you can.
