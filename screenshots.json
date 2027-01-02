@@ -18,8 +18,14 @@
   ],
   "screens": [
     "serverSelect",
+    "serverDelete",
+    "serverUnreachable",
     "userSelect",
+    "userSelectEmpty",
+    "signIn",
+    "quickConnect",
     "home",
+    "userMenu",
     "homeGearMenu",
     "homeFavorites",
     "libraryGrid",
@@ -147,12 +153,36 @@
           "caption": "Server select"
         },
         {
+          "name": "serverDelete",
+          "caption": "Delete a saved server"
+        },
+        {
+          "name": "serverUnreachable",
+          "caption": "A server that can't be reached"
+        },
+        {
           "name": "userSelect",
           "caption": "User select"
         },
         {
+          "name": "userSelectEmpty",
+          "caption": "User select with no users"
+        },
+        {
+          "name": "signIn",
+          "caption": "Sign in with a password"
+        },
+        {
+          "name": "quickConnect",
+          "caption": "Quick Connect"
+        },
+        {
           "name": "home",
           "caption": "Home"
+        },
+        {
+          "name": "userMenu",
+          "caption": "User menu"
         },
         {
           "name": "homeGearMenu",
