@@ -146,7 +146,35 @@
     "movieSpecialFeatures",
     "movieCollections",
     "movieSimilar",
-    "collectionDetails"
+    "collectionDetails",
+    "homeThemeJellyrockBlack",
+    "homeThemeEmerald",
+    "homeThemeEmber",
+    "homeThemeRose",
+    "homeThemeOcean",
+    "homeThemeDusk",
+    "homeThemeMidnight",
+    "homeThemeHighContrast",
+    "homeCustomTheme",
+    "movieCustomTheme",
+    "settingReset",
+    "homeNoClock",
+    "osdNoClock",
+    "homeNoBackdrop",
+    "movieNoBackdrop",
+    "movieRatings",
+    "movieNoRatings",
+    "episodeNoRating",
+    "movieNoTagline",
+    "episodesBlurred",
+    "tvNoUnwatchedCount",
+    "settingsLanguages",
+    "homeLanguage",
+    "signInLanguage",
+    "homeServerFont",
+    "settingOutOfRange",
+    "settingsReset",
+    "slowLibrary"
   ],
   "storeScreens": [
     "userSelect",
@@ -746,6 +774,124 @@
         {
           "name": "collectionDetails",
           "caption": "Collection details"
+        }
+      ]
+    },
+    {
+      "id": "look-and-language",
+      "title": "Look and language",
+      "screens": [
+        {
+          "name": "homeThemeJellyrockBlack",
+          "caption": "The JellyRock (Black) theme"
+        },
+        {
+          "name": "homeThemeEmerald",
+          "caption": "The Emerald theme"
+        },
+        {
+          "name": "homeThemeEmber",
+          "caption": "The Ember theme"
+        },
+        {
+          "name": "homeThemeRose",
+          "caption": "The Rose theme"
+        },
+        {
+          "name": "homeThemeOcean",
+          "caption": "The Ocean theme"
+        },
+        {
+          "name": "homeThemeDusk",
+          "caption": "The Dusk theme"
+        },
+        {
+          "name": "homeThemeMidnight",
+          "caption": "The Midnight theme"
+        },
+        {
+          "name": "homeThemeHighContrast",
+          "caption": "The High Contrast theme"
+        },
+        {
+          "name": "homeCustomTheme",
+          "caption": "A theme in your own colors"
+        },
+        {
+          "name": "movieCustomTheme",
+          "caption": "Movie details in your own colors"
+        },
+        {
+          "name": "settingReset",
+          "caption": "Resetting one color"
+        },
+        {
+          "name": "homeNoClock",
+          "caption": "Home with the clock hidden"
+        },
+        {
+          "name": "osdNoClock",
+          "caption": "Playback controls with the clock hidden"
+        },
+        {
+          "name": "homeNoBackdrop",
+          "caption": "Home with background pictures on details only"
+        },
+        {
+          "name": "movieNoBackdrop",
+          "caption": "Movie details with no background picture"
+        },
+        {
+          "name": "movieRatings",
+          "caption": "Community and critic ratings"
+        },
+        {
+          "name": "movieNoRatings",
+          "caption": "Movie details with the ratings hidden"
+        },
+        {
+          "name": "episodeNoRating",
+          "caption": "An episode with its rating hidden"
+        },
+        {
+          "name": "movieNoTagline",
+          "caption": "Movie details with the tagline hidden"
+        },
+        {
+          "name": "episodesBlurred",
+          "caption": "Unwatched episodes blurred"
+        },
+        {
+          "name": "tvNoUnwatchedCount",
+          "caption": "Shows with no unwatched count"
+        },
+        {
+          "name": "settingsLanguages",
+          "caption": "Finding a language"
+        },
+        {
+          "name": "homeLanguage",
+          "caption": "Home in Polish"
+        },
+        {
+          "name": "signInLanguage",
+          "caption": "Signing in, in Polish"
+        },
+        {
+          "name": "homeServerFont",
+          "caption": "Home in Georgian, with the server's font"
+        },
+        {
+          "name": "settingOutOfRange",
+          "caption": "A number outside its limits"
+        },
+        {
+          "name": "settingsReset",
+          "caption": "Resetting every setting"
+        },
+        {
+          "name": "slowLibrary",
+          "caption": "A library that is slow to load"
         }
       ]
     }
